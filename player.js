@@ -1,6 +1,6 @@
 // Movement states and the procedural character animation.
 import * as THREE from 'three';
-import { HALF } from './city.js';
+import { HALF } from './city.js?v=89b15bb4';
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), Yx = V(0, 1, 0), clamp = THREE.MathUtils.clamp, damp = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
 export const T = { G: 26.5, dive: 1.6, steer: 1.9, air: 15, pump: 10, max: 58, rope: [15, 62], clear: 6.5, run: 9, sprint: 17, jump: 12.5, zip: 54, perfect: [30, 60] };
 export class Player {

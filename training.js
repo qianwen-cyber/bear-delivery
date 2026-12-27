@@ -1,6 +1,6 @@
 // 到職訓練: ten lessons, one move each. A translucent instructor loops the move with the same physics as the player.
 import * as THREE from 'three';
-import { Player } from './player.js';
+import { Player } from './player.js?v=89b15bb4';
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 export function lessons(C, touch) {
   const J = touch ? '飛索' : '空白鍵', E = touch ? '拉近' : 'E', S = touch ? '俯衝' : 'Shift', run = (i, p) => { i.x = 0; i.y = 1; };

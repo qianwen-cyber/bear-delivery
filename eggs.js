@@ -1,7 +1,7 @@
 // Small surprises around the city.
 import * as THREE from 'three';
-import { dress } from './look.js';
-import { HALF } from './city.js';
+import { dress } from './look.js?v=89b15bb4';
+import { HALF } from './city.js?v=89b15bb4';
 export const EGGS = { cat: '五隻屋頂貓', sky: '塔頂的天燈', train: '搭便車', bear: '熊的心事', five: '擊掌搭檔' };
 export const BEAR = ['吼。', '我不是背包，我是熊。', '飛高一點嘛，我想看海。', '箱子裡好香，我可以吃一口嗎？', '剛剛那下很帥。', '我的 V 字是天生的喔。', '你有聽到貓叫嗎？在屋頂。', '最高的那座塔，上面好像有東西。', '慢慢來，我不趕時間。啊，客人趕。', '謝謝你每天背著我。'];
 export class Eggs {

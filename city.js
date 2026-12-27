@@ -1,6 +1,6 @@
 // City layout, colliders and all instanced scenery.
 import * as THREE from 'three';
-import { U, dress, facade, ground, water } from './look.js';
+import { U, dress, facade, ground, water } from './look.js?v=89b15bb4';
 export const P = 84, W = 22, N = 13, HALF = P * N / 2;
 export function rng(s) { return () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const SIGNS = ['海霧旅社', '阿港麵店', '晚潮咖啡', '燈塔藥局', '銀線鐘錶', '月台書局', '鹽風冰室', '南風照相', '夜航戲院', '潮聲唱片', '老船長茶', '白浪洗衣', '星屑電器', '港口卡拉', '小島牙科', '渡口酒家'];

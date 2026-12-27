@@ -1,6 +1,6 @@
 // Customers: round smiley faces that pop out of the window. All original, built from simple shapes.
 import * as THREE from 'three';
-import { dress } from './look.js';
+import { dress } from './look.js?v=89b15bb4';
 const M = (c, k = .30) => dress(new THREE.MeshStandardMaterial({ color: c, roughness: .6 }), { key: 'guest' + k, emissive: `totalEmissiveRadiance+=diffuseColor.rgb*${k.toFixed(2)};` });
 const S = new THREE.SphereGeometry(1, 28, 20), ARC = new THREE.TorusGeometry(1, .19, 8, 20, Math.PI), RING = new THREE.TorusGeometry(1, .12, 8, 28), CONE = new THREE.ConeGeometry(1, 1, 20), CYL = new THREE.CylinderGeometry(1, 1, 1, 20);
 export const LOOKS = [{ c: '#ffcf7a', h: 'sprout', p: 1.35 }, { c: '#9fdcc4', h: 'cap', p: .75 }, { c: '#f6a98f', h: 'phones', p: 1.1 }, { c: '#c3b4f0', h: 'bun', p: 1.55 }, { c: '#9cc9f2', h: 'glasses', p: .95 }, { c: '#f4b8cf', h: 'bow', p: 1.75 }];

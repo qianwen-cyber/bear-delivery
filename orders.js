@@ -1,5 +1,5 @@
 // Orders: fly past a stall to pick up, fly past a dock to deliver. No phone, no stopping.
-import { NOTES, LATE } from './notes.js';
+import { NOTES, LATE } from './notes.js?v=89b15bb4';
 export const FOOD = [{ n: '便當', T: 82 }, { n: '奶茶', T: 76 }, { n: '剉冰', T: 48 }], COL = ['#4fe0cf', '#ff7d55', '#ffd23f'], SHIFT = 360;
 export class Orders {
   constructor(city, ev) { this.c = city; this.ev = ev; this.reset(); }
